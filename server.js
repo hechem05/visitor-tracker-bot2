@@ -7,11 +7,11 @@ const app = express();
 app.use(express.json());
 app.use(cors());
 
-const BOT_TOKEN = "8673384230:AAGL8W0XLTWI8nybvBo8q-Wk9NwUlEgQDE4";
+const BOT_TOKEN = "8747403406:AAHkwpWlx5rXGbysAPa0mcSt32OOjAXluI8";
 
 const CHAT_IDS = [
     "7822574012",
-    "8602428097"
+    "8810644107"
 ];
 
 app.post("/visit", async (req, res) => {
